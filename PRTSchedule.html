@@ -8,18 +8,21 @@
     </head> 
 
     <body>
-        <nav class="top-nav" aria-label ="Main navigation">     
-            <a class="nav-home" href="index.html">  
-                <img src="Images/2050Logo(rough).png" alt="Evansdale 2050"> 
+        <nav class="top-nav" aria-label ="Main navigation">     <!-- Container for Page top Dropdown menu -->
+            <a class="nav-home" href="index.html">  <!-- defines a class for style.css to refer to with style data, creates a clickable link back to the home page -->
+                <img src="Images/2050Logo(rough).png" alt="Evansdale 2050"> <!-- The link to go back home uses the image stated here as a target for interaction, alt is a text description for people using screen readers -->
             </a>
 
-            <details class="dropdown"> 
-                <summary>Menu</summary> 
-                <div class="dropdown-links"> 
-                    <a href="https://www.wvu.edu/"> WVU </a>       
-                    <a href="index.html"> About CIL </a>      
-                    <a href="stories.html"> Stories </a>            
-                    <a href="Technology.html"> Lab Equipment </a>   
+            <a class = "reference-button " href = "https://www.wvu.edu/">
+                <img src = "https://static.wvu.edu/global/images/logos/wvu/wvu-logo--2.0.0.svg" alt = "The Flying WV">
+            </a>
+
+            <details class="dropdown"> <!-- creates an expandable, collapsible section -->
+                <summary>Menu</summary> <!-- Visible part you click to open the dropdown menu -->
+                <div class="dropdown-links"> <!-- Groups the links in the dropdown menu-->
+                    <a href="index.html"> About the CIL</a> 
+                    <a href="stories.html"> Stories </a> 
+                    <a href="Technology.html"> Lab Equipment </a>
                 </div>
             </details>
         </nav>
@@ -36,14 +39,14 @@
                 <div> 
                     <section>
                     <p>
-                        The Personal Rapid Transit (PRT) system is a unique, autonomous guideway transit system that connects 3 key areas of WVU's Morgantown campus. 
-                        Phase 1 of the PRT was dedicated in 1972, only operating rides between the Downtown and Evansdale campus.
-                        The PRT officially opened in October of 1975.
-                        In 1979 the tracks were extended to the Health Sciences center.
-                        Today the PRT runs 67 cars that have facilitated over 100 million trips helping to reduce Morgantowns already congested streets.
-                        The PRT hosts over 12,000 daily average riders, removing roughly 450 cars from the roads annualy, saving enough energy to over 260 homes for a year.
+                        The Personal Rapid Transit (PRT) system is an autonomous guideway transit system connecting three areas of WVU's Morgantown campus.
+                        Phase 1 was dedicated in 1972 and initially connected the Downtown and Evansdale campuses.
+                        The PRT officially opened in October 1975.
+                        The tracks were extended to the Health Sciences campus in 1979.
+                        Today, the PRT operates 67 cars that have carried more than 100 million trips, helping reduce congestion on Morgantown's streets.
+                        It serves an average of more than 12,000 riders per day and removes approximately 450 cars from the roads annually, saving enough energy to power more than 260 homes for a year.
                     </p>
-                    <a class="reference-button" href="https://prt.wvu.edu/about-the-prt">The Personal Rapid Transit System</a>
+                    <a class="reference-button" href="https://prt.wvu.edu/about-the-prt">Learn more about the PRT</a>
                     </section> 
                 </div>
                 <img class = "PRT-pic-2" src = "Images/PRT2.webp" alt = "Picture of the Original PRT design from the 1970's">
@@ -54,11 +57,11 @@
                 <img src = "Images/IntroHeader1.jpg" alt= "Industrial conveyor system used for the PRT emulator">
                 <div>
                     <p> <Section>
-                        Inside the CIL you'll quickly notice a large industrial conveyor system to one side of the room.
-                        This setup is used to simulate the PRT through multiple stations and kick flaps to control cart routing.
-                        This acts as a powerful tool for not only testing and research, but also as a teaching instrument.
-                        Students utilize Programmable logic controllers learn about scheduling, routing, and parameter sensitivity.
-                        The conveyor system functions off of Compressor/vacuum mechanisms, teaching students about line pressure maintainence and function.
+                        A large industrial conveyor system in the CIL is used to simulate PRT operations.
+                        It includes multiple stations and diverting flaps that control vehicle routing.
+                        The emulator supports research, testing, and hands-on instruction.
+                        Students use programmable logic controllers to study scheduling, routing, and parameter sensitivity.
+                        The conveyor operates using compressed air and vacuum mechanisms, giving students experience with pressure regulation and system operation.
                     </Section> </p>
                 </div>
             </div>
@@ -78,7 +81,7 @@
         </main>
 
         <footer>
-            <p>&copy; 2026: Property of Connor F, not subject to any scrutiny which he may find insulting.</p>
+            <p>&copy; 2026 Connor F. All rights reserved.</p>
         </footer>
 
     </body>

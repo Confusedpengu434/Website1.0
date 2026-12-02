@@ -10,17 +10,20 @@
 
     <body>
         
-        <nav class="top-nav" aria-label = "Main Navigation">
-            <a class = "nav-home" href="index.html"> 
-                <img src="Images/2050Logo(rough).png" alt = "Evansdale2050">
+        <nav class="top-nav" aria-label ="Main navigation">     <!-- Container for Page top Dropdown menu -->
+            <a class="nav-home" href="index.html">  <!-- defines a class for style.css to refer to with style data, creates a clickable link back to the home page -->
+                <img src="Images/2050Logo(rough).png" alt="Evansdale 2050"> <!-- The link to go back home uses the image stated here as a target for interaction, alt is a text description for people using screen readers -->
             </a>
 
-            <details class = "dropdown">
-                <summary> Menu </summary>
-                <div class="dropdown-links">
-                    <a href = "index.html"> About the CIL </a>
-                    <a href = "https://www.wvu.edu/"> WVU </a>
-                    <a href = "stories.html"> Stories </a>
+            <a class = "reference-button " href = "https://www.wvu.edu/">
+                <img src = "https://static.wvu.edu/global/images/logos/wvu/wvu-logo--2.0.0.svg" alt = "The Flying WV">
+            </a>
+
+            <details class="dropdown"> <!-- creates an expandable, collapsible section -->
+                <summary>Menu</summary> <!-- Visible part you click to open the dropdown menu -->
+                <div class="dropdown-links"> <!-- Groups the links in the dropdown menu-->
+                    <a href="index.html"> About the CIL </a>   <!-- -->
+                    <a href="stories.html"> Stories </a>            <!-- -->
                 </div>
             </details>
         </nav>
@@ -34,9 +37,9 @@
             <div class = "PRT-emu">
                 <p> 
                     The PRT emulator is a modified conveyor system designed to model WVU's Personal Rapid Transit system.
-                    It includes diverting flaps to route cars as well as simulated stops to emulate different locations for ride vehicles to reach.
-                    The system operates on Programmable logic controllers (PLCs) that determine how each vehicle is routed.
-                    The emulator gives students an opportunity to develop and test programs instead of doing tests on live systems. 
+                    It uses diverting flaps to route cars and simulated stops to represent different stations.
+                    Programmable logic controllers (PLCs) determine how each vehicle moves through the system.
+                    The emulator gives students an opportunity to develop and test programs without experimenting on operational systems.
                 </p>
                 <img src = "Images/IntroHeader1.jpg" alt = "Image of the PRT emulator">
             </div>
@@ -48,8 +51,8 @@
                 <img src = Images/mechArm.jpg alt = "image of smart manufacturing arm">
                 <p> 
                     The conveyor system used by the PRT emulator can be modified to represent a manufacturing line.
-                    The system includes a robotic manufacturing arm that can scan, sort, and palletize. 
-                    Students use this mock cell to study automation trade-offs, timing, throughput limitations, and hardware control software.
+                    The system includes a robotic arm that can scan, sort, and palletize items.
+                    Students use this mock cell to study automation trade-offs, timing, throughput limitations, and the interaction between hardware and control software.
                 </p>
             </div>
 
@@ -58,26 +61,25 @@
             <h2> Multi-intersection Traffic Signal Network </h2>
             <div class = "pic-cell C2-pic-right">
                 <p>
-                    The Traffic signal network in the lab is intentionally complex as a way to resemble systems students may run into in the field.
-                    Real-world systems are constantly expanded and modified which adds layers of complexity on these systems.
-                    The signaling system is designed to minimize reliance on rigid timing structures through artificial intelligence safeguards.
-                    These safeguards help to adjust the signal timing while working to prevent decisions made from AI hallucinations.
-                    The data pipeline moves from collection, to processing, finally ending in decision-making.
-                    This pipeline leads to the system deciding what color the light should be.
+                    The lab's traffic signal network is intentionally complex to resemble systems students may encounter in the field.
+                    Real-world systems are frequently expanded and modified, adding layers of complexity over time.
+                    The network minimizes reliance on fixed timing and uses artificial intelligence (AI) safeguards to support adaptive signal control.
+                    These safeguards help prevent unsafe decisions based on inaccurate AI outputs.
+                    The data pipeline moves from collection to processing and then to decision-making, where the system selects the appropriate signal.
                 </p>
                 <img src = "Images/Intersection1.png" alt = "model intersection from Signal network">    
             </div>
 
             <hr>
 
-            <h2> Power Generation and  Management </h2>
+            <h2> Power Generation and Management </h2>
             <div class = "pic-cell C2-pic-left">
                 <img src = Images/power.jpg alt = "Dr. Hefeida examining a wind turbine used by the CIL">
                 <p>
                     The lab uses wind turbines and solar panels to generate clean, renewable energy.
-                    the generators are mounted to a cart so they can be wheeled outside during testing.
-                    When attached to the cart, generators are wired to a battery bank that collects power, and controls when it is released.
-                    This system gives students experience with electrical connections, energy management, and power routing prioritization.
+                    The generators are mounted on a cart so they can be moved outdoors for testing.
+                    They are connected to a battery bank that stores generated power and controls when it is released.
+                    This system gives students experience with electrical connections, energy management, and prioritizing power distribution.
                 </p>
             </div>
             
@@ -85,7 +87,7 @@
 
 
         <footer>
-            <p>&copy; 2026: Property of Connor F, not subject to any scrutiny which he may find insulting.</p>
+            <p>&copy; 2026 Connor F. All rights reserved.</p>
         </footer>
     </body>
 
